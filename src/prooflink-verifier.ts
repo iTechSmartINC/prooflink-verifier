@@ -4,7 +4,7 @@
  * 
  * Don't trust our AI. Trust the math.
  * 
- * MIT License — https://github.com/Iteksmart/prooflink-verifier
+ * MIT License — https://github.com/iTechSmartINC/prooflink-verifier
  */
 
 import crypto from 'crypto'

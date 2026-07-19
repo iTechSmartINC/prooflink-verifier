@@ -1,6 +1,6 @@
 # ProofLink™ Verifier
 
-[![CI](https://github.com/Iteksmart/prooflink-verifier/actions/workflows/ci.yml/badge.svg)](https://github.com/Iteksmart/prooflink-verifier/actions/workflows/ci.yml) [![npm](https://img.shields.io/npm/v/%40itechsmart%2Fprooflink-verifier)](https://www.npmjs.com/package/@itechsmart/prooflink-verifier) [![license](https://img.shields.io/badge/license-MIT-blue)](./LICENSE) [![Verify Live](https://img.shields.io/badge/verify-live-00A870)](https://verify.itechsmart.dev) [![ledger](https://img.shields.io/badge/live_ledger-80%2C000%2B_receipts-22d3ee)](https://verify.itechsmart.dev)
+[![CI](https://github.com/iTechSmartINC/prooflink-verifier/actions/workflows/ci.yml/badge.svg)](https://github.com/iTechSmartINC/prooflink-verifier/actions/workflows/ci.yml) [![npm](https://img.shields.io/npm/v/%40itechsmart%2Fprooflink-verifier)](https://www.npmjs.com/package/@itechsmart/prooflink-verifier) [![license](https://img.shields.io/badge/license-MIT-blue)](./LICENSE) [![Verify Live](https://img.shields.io/badge/verify-live-00A870)](https://verify.itechsmart.dev) [![ledger](https://img.shields.io/badge/live_ledger-80%2C000%2B_receipts-22d3ee)](https://verify.itechsmart.dev)
 
 > **Every other AI-accountability standard is a PDF. ProofLink is a running ledger of
 > 80,000+ cryptographically-sealed AI actions you can verify right now — not a spec, a
@@ -8,7 +8,7 @@
 
 **Open-source, zero-dependency cryptographic verification logic for iTechSmart UAIO
 receipts** — the reference implementation of the
-[ProofLink Receipt Standard **v3.0**](https://github.com/Iteksmart/prooflink-standard/blob/main/ProofLink-Receipt-Standard-v3.md).
+[ProofLink Receipt Standard **v3.0**](https://github.com/iTechSmartINC/prooflink-standard/blob/main/ProofLink-Receipt-Standard-v3.md).
 
 **Independently verify what an autonomous AI actually did.**
 
@@ -62,7 +62,7 @@ links, **not a chain break** (`breaks: 0`). We do not claim all 79k are strict-v
   `prooflink_verify_chain`.
 - **FastAPI / REST** — `verify.itechsmart.dev` exposes `/api/export`, `/api/verify/<id>`,
   `/api/chain`, `/api/stats`, `/api/anchors`, `/api/how-to-verify`.
-- **SDK** — [`prooflink-sdk`](https://github.com/Iteksmart/prooflink-sdk) (Python +
+- **SDK** — [`prooflink-sdk`](https://github.com/iTechSmartINC/prooflink-sdk) (Python +
   TypeScript) for sealing; this repo for zero-dependency verification.
 
 ProofLink aligns conceptually with the IETF Internet-Draft
@@ -94,7 +94,7 @@ Grab any receipt ID from the live ledger at **[verify.itechsmart.dev](https://ve
 ## Conformance to ProofLink Receipt Standard v3.0
 
 This verifier ships a **Standard v3.0-conformant** verifier for the **live v3
-receipt format** ([`ProofLink-Receipt-Standard-v3.md`](https://github.com/Iteksmart/prooflink-standard/blob/main/ProofLink-Receipt-Standard-v3.md)). Import the `*V3` API:
+receipt format** ([`ProofLink-Receipt-Standard-v3.md`](https://github.com/iTechSmartINC/prooflink-standard/blob/main/ProofLink-Receipt-Standard-v3.md)). Import the `*V3` API:
 
 ```ts
 import { verifyV3, verifyReceiptV3, verifyChainV3 } from "prooflink-verifier";

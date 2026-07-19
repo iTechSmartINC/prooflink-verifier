@@ -1,7 +1,7 @@
 /**
  * ProofLink Receipt Standard v3.0 — conformant v3 verifier.
  *
- * Spec: https://github.com/Iteksmart/prooflink-standard/blob/main/ProofLink-Receipt-Standard-v3.md
+ * Spec: https://github.com/iTechSmartINC/prooflink-standard/blob/main/ProofLink-Receipt-Standard-v3.md
  * Live: https://verify.itechsmart.dev/api/how-to-verify
  *
  * ─────────────────────────────────────────────────────────────────────────
